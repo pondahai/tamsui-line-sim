@@ -58,7 +58,7 @@
 網頁是成品,原稿和工具都在 [train_sim](https://github.com/pondahai/train_sim)。那是作者用 Python 寫的專案,起點是想試試看用 AI 寫程式,早期大多以 Gemini 2.5 Pro 協助完成。
 
 ```
-場景文字檔(.txt)→ 場景編輯器與桌面版試玩 → 匯出單一 HTML → 這個網頁
+場景文字檔(.txt)→ 場景編輯器與桌面版試玩 → 匯出網頁 → 這個網頁
 ```
 
 ### 場景檔
