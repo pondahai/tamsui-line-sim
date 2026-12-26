@@ -27,6 +27,7 @@
 - 淡水河岸的紅樹林
 - 紅樹林站旁的淡海輕軌車站與高架橋,還有依山而建的社區
 - 遠方的大屯山與觀音山;天空在北投站和關渡隧道各換一次
+- 淡水站旁的殼牌倉庫
 - 淡水站的紅磚站體、紅瓦屋頂與路線終點
 
 | | |
@@ -93,7 +94,7 @@ import 關渡站.txt
 
 行駛只有加速、煞車和自然減速。沒有號誌、時刻表、車門、乘客和其他列車,也沒有駕駛艙。
 
-聲音全部由程式合成,沒有錄音。列車有滾動、馬達和煞車聲,壓過岔軌時有喀噠聲,沿線有月台、車流、鳥鳴和河水聲。馬達聲仿西門子 GTO 變頻器,起步時會唱出一串上升的音階;真實的淡水線列車不一定是這種聲音。
+除了岔軌聲剪自真實錄音,其他聲音都由程式合成。列車有滾動、馬達和煞車聲,壓過岔軌時有喀噠聲,沿線有月台、車流、鳥鳴和河水聲。馬達聲仿西門子 GTO 變頻器,起步時會唱出一串上升的音階;真實的淡水線列車不一定是這種聲音。
 
 ### Claude 做了什麼
 
@@ -127,4 +128,5 @@ Claude 不是在編輯器裡用滑鼠一個個擺,而是寫程式產生場景檔
 - 地圖資料 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),採 ODbL 授權。
 - 高程資料:NASA SRTM(公有領域)。
 - 3D 函式庫:[Three.js](https://threejs.org/)(MIT 授權,全文見 [three.LICENSE](three.LICENSE))。
+- 岔軌聲:剪自 InspectorJ 的 [Train, Accelerating Away, Clip Clop, A.wav](https://freesound.org/people/InspectorJ/sounds/410738/),採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權;已剪成單一次撞擊、轉為單聲道並調整音量。
 - 本專案是個人作品,與臺北捷運公司、新北捷運公司及其他單位無關,也未經其授權或認可。站名與標誌屬於各自的權利人。
