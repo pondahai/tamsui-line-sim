@@ -11,6 +11,12 @@
 
 兩條路線各是一頁,按「選站」(或 T 鍵)可以在最上面切換。
 
+網址可以直接指定從哪一站開始,在後面加 `?station=站名`;要選方向再加 `&to=終點站名`:
+
+- [從沙崙站開往淡水漁人碼頭站](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)
+- [從沙崙站開往濱海沙崙站](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙&to=濱海沙崙)
+- [從關渡站開往淡水站](https://pondahai.github.io/tamsui-line-sim/?station=關渡)
+
 > 第一次開啟,淡水線要下載約 23 MB,淡海輕軌約 12 MB。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
 
 這條路線的沿線場景,由 AI 助理 **Claude**(Anthropic)操作作者自製的場景編輯工具做成。作者決定方向、試玩、指出哪裡不像,Claude 查資料、擺放物件、畫貼圖,再檢查與修正。
