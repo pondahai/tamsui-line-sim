@@ -49,7 +49,7 @@
 ## 淡海輕軌
 
 - **綠山線:** 紅樹林站 → 崁頂站,共 11 站,可以來回。
-- **藍海線:** 濱海沙崙站 → 台北海洋大學站 → 沙崙站 → 淡水漁人碼頭站,可以來回。
+- **藍海線:** 濱海沙崙站 → 台北海洋大學站 → 沙崙站 → 淡水漁人碼頭站,可以來回。這條線是日落時分,夕陽在出海口方向。
 - 四段路線之間用「選站」切換;開到一段的終點時,放開「加速」再按一次,也會駛入下一段。
 
 ### 特色景色
@@ -67,9 +67,9 @@
 
 | | |
 | --- | --- |
-| ![淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋](images/fishermans-wharf.jpg)<br>淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋 | ![淡江大橋與遠方的觀音山](images/danjiang-bridge.jpg)<br>淡江大橋與遠方的觀音山 |
-| ![漁人碼頭的情人橋](images/lovers-bridge.jpg)<br>漁人碼頭的情人橋 | ![情人塔與福容飯店](images/lovers-tower.jpg)<br>情人塔與福容飯店 |
-| ![藍海橋與公司田溪出海口](images/lanhai-estuary.jpg)<br>藍海橋與公司田溪出海口 | ![從列車上看藍海橋](images/lanhai-bridge.jpg)<br>從列車上看藍海橋 |
+| ![淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋](images/fishermans-wharf.jpg)<br>淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋 | ![夕陽下的淡江大橋](images/danjiang-bridge.jpg)<br>夕陽下的淡江大橋 |
+| ![漁人碼頭的情人橋與夕陽](images/lovers-bridge.jpg)<br>漁人碼頭的情人橋與夕陽 | ![情人塔與福容飯店](images/lovers-tower.jpg)<br>情人塔與福容飯店 |
+| ![藍海橋、公司田溪與遠方的出海口](images/lanhai-estuary.jpg)<br>藍海橋、公司田溪與遠方的出海口 | ![從列車上看藍海橋](images/lanhai-bridge.jpg)<br>從列車上看藍海橋 |
 | ![淡海機廠](images/danhai-depot.jpg)<br>淡海機廠 | ![淡水行政中心站前的高架段](images/danhai-station.jpg)<br>淡水行政中心站前的高架段 |
 
 部分截圖是把鏡頭移到車外拍的,行駛時只能從列車上看。
