@@ -177,6 +177,7 @@ Claude 不是在編輯器裡用滑鼠一個個擺,而是寫程式產生場景檔
 
 - 地圖資料 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),採 ODbL 授權。
 - 高程資料:NASA SRTM(公有領域)。
+- 淡水老街的房屋位置與高度、淡水站周圍的高程:內政部[國土測繪中心](https://www.nlsc.gov.tw/)(三維建物模型、等高線、正射影像)。
 - 3D 函式庫:[Three.js](https://threejs.org/)(MIT 授權,全文見 [three.LICENSE](three.LICENSE))。
 - 岔軌聲:剪自 InspectorJ 的 [Train, Accelerating Away, Clip Clop, A.wav](https://freesound.org/people/InspectorJ/sounds/410738/),採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權;已剪成單一次撞擊、轉為單聲道並調整音量。
 - 本專案是個人作品,與臺北捷運公司、新北捷運公司及其他單位無關,也未經其授權或認可。站名與標誌屬於各自的權利人。
