@@ -71,11 +71,13 @@
 | **淡海機廠** | 崁頂站旁的廠房、停車軌道與停放的輕軌列車 |
 | **高架段** | 紅樹林站到濱海義山站之間的高架橋與車站,起點旁邊就是捷運淡水線 |
 
+**▶ 直接開始看夕陽:**[從台北海洋大學站出發,過藍海橋看淡江大橋](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學),或[從沙崙站出發,開往漁人碼頭](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)。點下面的黃昏截圖也可以。
+
 | | |
 | --- | --- |
-| ![淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋](images/fishermans-wharf.jpg)<br>淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋 | ![夕陽下的淡江大橋](images/danjiang-bridge.jpg)<br>夕陽下的淡江大橋 |
-| ![漁人碼頭的情人橋與夕陽](images/lovers-bridge.jpg)<br>漁人碼頭的情人橋與夕陽 | ![情人塔與福容飯店](images/lovers-tower.jpg)<br>情人塔與福容飯店 |
-| ![藍海橋、公司田溪與遠方的出海口](images/lanhai-estuary.jpg)<br>藍海橋、公司田溪與遠方的出海口 | ![從列車上看藍海橋](images/lanhai-bridge.jpg)<br>從列車上看藍海橋 |
+| [![淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋](images/fishermans-wharf.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)<br>淡水漁人碼頭、福容飯店、情人塔與遠方的淡江大橋<br>[▶ 從沙崙站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙) | [![夕陽下的淡江大橋](images/danjiang-bridge.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學)<br>夕陽下的淡江大橋<br>[▶ 從台北海洋大學站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學) |
+| [![漁人碼頭的情人橋與夕陽](images/lovers-bridge.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)<br>漁人碼頭的情人橋與夕陽<br>[▶ 從沙崙站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙) | [![情人塔與福容飯店](images/lovers-tower.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)<br>情人塔與福容飯店<br>[▶ 從沙崙站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙) |
+| [![藍海橋、公司田溪與遠方的出海口](images/lanhai-estuary.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學)<br>藍海橋、公司田溪與遠方的出海口<br>[▶ 從台北海洋大學站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學) | [![從列車上看藍海橋](images/lanhai-bridge.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學)<br>從列車上看藍海橋<br>[▶ 從台北海洋大學站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學) |
 | ![淡海機廠](images/danhai-depot.jpg)<br>淡海機廠 | ![淡水行政中心站前的高架段](images/danhai-station.jpg)<br>淡水行政中心站前的高架段 |
 
 部分截圖是把鏡頭移到車外拍的,行駛時只能從列車上看。
