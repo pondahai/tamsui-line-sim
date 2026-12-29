@@ -6,7 +6,7 @@
 
 **▶ 開始駕駛:<https://pondahai.github.io/tamsui-line-sim/>**
 
-> 第一次開啟要下載約 20 MB。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
+> 第一次開啟要下載約 17 MB。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
 
 這條路線的沿線場景,由 AI 助理 **Claude**(Anthropic)操作作者自製的場景編輯工具做成。作者決定方向、試玩、指出哪裡不像,Claude 查資料、擺放物件、畫貼圖,再檢查與修正。
 
