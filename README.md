@@ -1,4 +1,4 @@
-# 捷運淡水線網頁模擬器
+# 網頁電車模擬器
 
 [![從空中俯瞰模擬器裡的關渡大橋](images/share.jpg)](https://pondahai.github.io/tamsui-line-sim/)
 
