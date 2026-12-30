@@ -17,7 +17,7 @@
 - [從沙崙站開往濱海沙崙站](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙&to=濱海沙崙)
 - [從關渡站開往淡水站](https://pondahai.github.io/tamsui-line-sim/?station=關渡)
 
-> 第一次開啟,淡水線下載約 19 MB、淡海輕軌約 9 MB 後就能開車;聲音與小地圖(約 5 MB、2 MB)接著在背景載入。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
+> 第一次開啟,淡水線下載約 8 MB、淡海輕軌約 4 MB 後就能開車;其餘路段、聲音與小地圖接著在背景載入(全部約 25 MB、12 MB)。網路太慢時,列車會在還沒載好的路段前自動停下。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
 
 這條路線的沿線場景,由 AI 助理 **Claude**(Anthropic)操作作者自製的場景編輯工具做成。作者決定方向、試玩、指出哪裡不像,Claude 查資料、擺放物件、畫貼圖,再檢查與修正。
 
