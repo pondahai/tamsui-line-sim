@@ -2,14 +2,15 @@
 
 [![從空中俯瞰模擬器裡的關渡大橋](images/share.jpg)](https://pondahai.github.io/tamsui-line-sim/)
 
-用瀏覽器駕駛列車,從**民權西路站**開到**淡水站**,或改開**淡海輕軌**到崁頂與漁人碼頭。不用安裝任何東西。
+用瀏覽器駕駛列車,從**民權西路站**開到**淡水站**,改開**淡海輕軌**到崁頂與漁人碼頭,或搭輕軌走進 **1904 年的淡水**。不用安裝任何東西。
 
 **▶ 開始駕駛**
 
 - **捷運淡水線:<https://pondahai.github.io/tamsui-line-sim/>**
 - **淡海輕軌:<https://pondahai.github.io/tamsui-line-sim/danhai/>**
+- **淡海輕軌走進 1904 年的淡水:<https://pondahai.github.io/tamsui-line-sim/tamsui1904/>**
 
-兩條路線各是一頁,按「選站」(或 T 鍵)可以在最上面切換。
+三條路線各是一頁,按「選站」(或 T 鍵)可以在最上面切換。
 
 網址可以直接指定從哪一站開始,在後面加 `?station=站名`;要選方向再加 `&to=終點站名`:
 
@@ -17,7 +18,7 @@
 - [從沙崙站開往濱海沙崙站](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙&to=濱海沙崙)
 - [從關渡站開往淡水站](https://pondahai.github.io/tamsui-line-sim/?station=關渡)
 
-> 第一次開啟,淡水線下載約 8 MB、淡海輕軌約 4 MB 後就能開車;其餘路段、聲音與小地圖接著在背景載入(全部約 25 MB、12 MB)。網路太慢時,列車會在還沒載好的路段前自動停下。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
+> 第一次開啟,淡水線下載約 8 MB、淡海輕軌約 4 MB 後就能開車,1904 年的淡水全部約 6.5 MB;其餘路段、聲音與小地圖接著在背景載入(全部約 25 MB、12 MB)。網路太慢時,列車會在還沒載好的路段前自動停下。建議用電腦版 Chrome、Edge、Firefox 或 Safari。有聲音,按「開始」後播放。
 
 這條路線的沿線場景,由 AI 助理 **Claude**(Anthropic)操作作者自製的場景編輯工具做成。作者決定方向、試玩、指出哪裡不像,Claude 查資料、擺放物件、畫貼圖,再檢查與修正。
 
@@ -82,6 +83,20 @@
 
 部分截圖是把鏡頭移到車外拍的,行駛時只能從列車上看。
 
+## 淡海輕軌走進 1904 年的淡水
+
+假想的旅程:軌道照規劃中的淡海輕軌二期(淡水站到漁人碼頭,約 3.5 公里),沿途的地形、河岸、街道和樹林則依 1904 年《臺灣堡圖》重建。軌道落在當年水面上的地方就架橋。
+
+- **去程是夕陽,回程是晴天:** 淡水站 → 淡水漁人碼頭站是黃昏,反方向是白天。
+- **站名括號裡是舊地名或地貌**,例如「觀潮廣場(滬尾街)」。
+- **看得到的東西:** 河上的戎克船與篷船、滬尾街的連棟街屋、福佑宮、滬尾偕醫館、小白宮、馬偕故居、紅毛城與領事官邸、海關碼頭,還有遠處的觀音山。
+- **刻意保留的現代元素:** 輕軌車站、捷運淡水站、淡江大橋與漁人碼頭。
+
+| | |
+| --- | --- |
+| [![夕陽下的淡水河、戎克船與遠方的淡江大橋](images/tamsui1904-boats.jpg)](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=輕軌淡水（淡水驛）&to=淡水漁人碼頭（沙丘）)<br>夕陽下的淡水河與戎克船<br>[▶ 從淡水站出發](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=輕軌淡水（淡水驛）&to=淡水漁人碼頭（沙丘）) | [![滬尾街的連棟街屋](images/tamsui1904-street.jpg)](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=觀潮廣場（滬尾街）)<br>滬尾街的連棟街屋<br>[▶ 從觀潮廣場站出發](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=觀潮廣場（滬尾街）) |
+| [![從列車上看紅毛城與領事官邸](images/tamsui1904-fort.jpg)](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=V24（油車口）)<br>紅毛城與領事官邸<br>[▶ 從 V24 站出發](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=V24（油車口）) | [![從軌道上看福佑宮](images/tamsui1904-temple.jpg)](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=觀潮廣場（滬尾街）)<br>福佑宮<br>[▶ 從觀潮廣場站出發](https://pondahai.github.io/tamsui-line-sim/tamsui1904/?station=觀潮廣場（滬尾街）) |
+
 ## 操作
 
 | 操作 | 功能 |
@@ -90,11 +105,12 @@
 | S / ↓ | 煞車(或按住畫面上的「煞車」) |
 | X | 倒車(或按住畫面上的「倒車」),行進中會先煞停,最高時速 25 公里 |
 | N / P | 跳到下一站 / 上一站 |
-| T | 選擇車站,或切換淡水線與淡海輕軌(或按畫面上的「選站」) |
+| T | 選擇車站,或切換到其他路線(或按畫面上的「選站」) |
 | 點一下畫面 | 鎖定滑鼠,移動即可轉頭;Esc 解除 |
 | 觸控拖曳 | 轉頭看四周 |
 | 滾輪 | 微調車速,可倒車 |
 | V | 看前方 |
+| Z | 望遠:3 倍、8 倍、恢復原狀 |
 | M | 開關小地圖(不受 H 影響) |
 | H | 切換按鈕與車速:都顯示、只留速度與站名、都隱藏;觸控按「隱藏」,之後點一下畫面切換 |
 | Page Up / Page Down | 放大 / 縮小小地圖 |
@@ -167,6 +183,7 @@ Claude 不是在編輯器裡用滑鼠一個個擺,而是寫程式產生場景檔
 - 車站內部、橋梁高度和部分道路標線是示意。
 - 明治橋放在現在中山橋的位置,各拱跨距與高度是依老照片估計的。
 - 淡水線那一頁的淡海輕軌只有紅樹林站一帶的車站與高架橋,沒有列車;完整路線在淡海輕軌那一頁。
+- 1904 年的淡水是示意的復原:街區、道路、河岸與樹林的範圍依堡圖,對準誤差約 10 到 35 公尺;街屋、洋樓與船的造型參考當時前後的老照片,每一棟的位置、數量與尺寸是示意。V24 以西的線形與車站位置是推定,不是官方定案。
 - 淡海輕軌的線形與站名依實際路線;橋梁與房屋的高度、漁人碼頭的船和車多為估計。
 
 ## 瀏覽器需求
@@ -179,6 +196,7 @@ Claude 不是在編輯器裡用滑鼠一個個擺,而是寫程式產生場景檔
 - 地圖資料 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),採 ODbL 授權。
 - 高程資料:NASA SRTM(公有領域)。
 - 淡水老街的房屋位置與高度、淡水站周圍的高程:內政部[國土測繪中心](https://www.nlsc.gov.tw/)(三維建物模型、等高線、正射影像)。
+- 1904 年的地形與街區:依中央研究院數位化的《臺灣堡圖》描繪;建物與船的造型參考國立臺灣大學圖書館「臺灣舊照片資料庫」等老照片。原圖與照片都沒有放進網頁。
 - 3D 函式庫:[Three.js](https://threejs.org/)(MIT 授權,全文見 [three.LICENSE](three.LICENSE))。
 - 岔軌聲:剪自 InspectorJ 的 [Train, Accelerating Away, Clip Clop, A.wav](https://freesound.org/people/InspectorJ/sounds/410738/),採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權;已剪成單一次撞擊、轉為單聲道並調整音量。
 - 本專案是個人作品,與臺北捷運公司、新北捷運公司及其他單位無關,也未經其授權或認可。站名與標誌屬於各自的權利人。
