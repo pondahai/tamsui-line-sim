@@ -66,6 +66,7 @@
 | 景色 | 在哪裡看 |
 | --- | --- |
 | **淡江大橋** | 單塔斜張橋,橫跨淡水河口。過藍海橋時(約 15.9 公里)往左前方看,之後到漁人碼頭站前也斷續看得到橋塔 |
+| **橋梁管理中心** | 淡江大橋淡水端、匝道環繞的圓形建築,屋頂呈 C 形並鋪太陽能板。約 16.9 公里、轉彎進漁人碼頭站前,在正前方的匝道後面;按 Z 用望遠看比較清楚 |
 | **藍海橋與出海口** | 輕軌跨過公司田溪出海口的白色拱橋,約 15.8 到 15.9 公里;橋下是沙灘與溪口 |
 | **情人塔與福容飯店** | 過藍海橋時在左前方;快到漁人碼頭站時(約 17.0 公里)塔在右前方 |
 | **漁人碼頭與情人橋** | 港池、遊艇、木棧道和白色斜張人行橋,在終點站西邊,行駛時大多被房屋擋住 |
@@ -80,6 +81,7 @@
 | [![漁人碼頭的情人橋與夕陽](images/lovers-bridge.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)<br>漁人碼頭的情人橋與夕陽<br>[▶ 從沙崙站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙) | [![情人塔與福容飯店](images/lovers-tower.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)<br>情人塔與福容飯店<br>[▶ 從沙崙站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙) |
 | [![藍海橋、公司田溪與遠方的出海口](images/lanhai-estuary.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學)<br>藍海橋、公司田溪與遠方的出海口<br>[▶ 從台北海洋大學站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學) | [![從列車上看藍海橋](images/lanhai-bridge.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學)<br>從列車上看藍海橋<br>[▶ 從台北海洋大學站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=台北海洋大學) |
 | [![淡海機廠](images/danhai-depot.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=崁頂)<br>淡海機廠<br>[▶ 從崁頂站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=崁頂) | [![淡水行政中心站前的高架段](images/danhai-station.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=新市一路)<br>淡水行政中心站前的高架段<br>[▶ 從新市一路站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=新市一路) |
+| [![淡江大橋旁的橋梁管理中心](images/danjiang-centre.jpg)](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙)<br>橋梁管理中心與淡江大橋<br>[▶ 從沙崙站出發](https://pondahai.github.io/tamsui-line-sim/danhai/?station=沙崙) | |
 
 部分截圖是把鏡頭移到車外拍的,行駛時只能從列車上看。
 
